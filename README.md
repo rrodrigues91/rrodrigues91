@@ -46,7 +46,7 @@ Sou psicólogo clínico com experiência em saúde mental e bem-estar. Atualment
 ## 📞 Entre em Contato
 
 - **GitHub:** [@rrodrigues91](https://github.com/rrodrigues91)
-- **Email:** [seu email aqui]
+- **Email:** rafaelrodrigues.nh@gmail.com
 - **LinkedIn:** [seu linkedin aqui]
 
 ---
